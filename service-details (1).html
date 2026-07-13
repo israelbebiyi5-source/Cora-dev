@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Détails du service - SnapFolio</title>
+  <meta name="description" content="Découvrez les détails d'un service proposé par SnapFolio.">
+  <meta name="keywords" content="service, design, développement, portfolio">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <style>
+    /* Style propre et équilibré pour le slider de service */
+    .service-details-slider {
+      position: relative;
+      width: 100%;
+      max-width: 700px;
+      aspect-ratio: 4 / 3;
+      background: #000;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      margin: 0 auto 1.2rem;
+    }
+    .service-details-slider .swiper-wrapper,
+    .service-details-slider .swiper-slide {
+      width: 100%;
+      height: 100%;
+    }
+    .service-details-slider .swiper-slide {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .service-details-slider .swiper-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      margin: 0;
+      background: #000;
+    }
+    .service-details-slider .swiper-pagination {
+      bottom: 10px;
+    }
+    .service-details-slider .swiper-pagination-bullet-active {
+      background: #fff;
+    }
+  </style>
+
+  <!-- =======================================================
+  * Template Name: SnapFolio
+  * Template URL: https://bootstrapmade.com/snapfolio-bootstrap-portfolio-template/
+  * Updated: Jul 21 2025 with Bootstrap v5.3.7
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="service-details-page">
+
+  <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+
+    <div class="header-container d-flex flex-column align-items-start">
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html"><i class="bi bi-house navicon"></i>Accueil</a></li>
+          <li><a href="index.html#about"><i class="bi bi-person navicon"></i> À propos</a></li>
+          <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> CV</a></li>
+          <li><a href="index.html#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
+          <li><a href="services.html" class="active"><i class="bi bi-hdd-stack navicon"></i> Services</a></li>
+          <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <div class="page-title dark-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">Détails du service</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li class="current">Détails du service</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+
+    <section id="service-details" class="service-details section">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4">
+          <div class="col-lg-8">
+              <div class="service-details-slider swiper mb-3">
+                <script type="application/json" class="swiper-config">
+                  {
+                    "loop": true,
+                    "speed": 600,
+                    "autoplay": {
+                      "delay": 5000
+                    },
+                    "slidesPerView": 1,
+                    "pagination": {
+                      "el": ".swiper-pagination",
+                      "type": "bullets",
+                      "clickable": true
+                    }
+                  }
+                </script>
+                <div class="swiper-wrapper align-items-center">
+                  <!-- Les slides sont générés dynamiquement selon le service sélectionné. -->
+                </div>
+                <div class="swiper-pagination"></div>
+              </div>
+              <div class="content mt-1">
+                <h3 id="service-title">Création de site web</h3>
+                <p id="service-summary">
+                  Je conçois et développe des sites web modernes, rapides et responsive, pensés pour mettre en valeur votre activité.
+                </p>
+                <p id="service-description">
+                  Chaque projet est pensé pour allier esthétique, performance et simplicité d’utilisation, afin de créer une expérience digitale fluide et professionnelle.
+                </p>
+
+                <div class="features mt-4">
+                  <div id="service-features" class="row gy-4"></div>
+                </div>
+
+                <p id="service-conclusion" class="mt-4">
+                  Ce service vous permet d’avoir une présence en ligne crédible, attractive et prête à convertir vos visiteurs en clients.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="service-info">
+                <h4>Informations du service</h4>
+                <div class="info-item">
+                  <i class="bi bi-clock"></i>
+                  <h5>Durée du projet</h5>
+                  <p id="service-duration">2 à 6 semaines</p>
+                </div>
+                <div class="info-item">
+                  <i class="bi bi-person-check"></i>
+                  <h5>Responsable</h5>
+                  <p id="service-responsible">BEBIYI Israel</p>
+                </div>
+                <div class="info-item">
+                  <i class="bi bi-telephone"></i>
+                  <h5>Contact</h5>
+                  <p id="service-contact">+229 0146747478</p>
+                </div>
+              </div>
+
+              <div class="related-services mt-5">
+                <h4>Services associés</h4>
+                <div id="related-services-list"></div>
+              </div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer position-relative">
+    <div class="container">
+      <div class="copyright text-center">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">SnapFolio</strong> <span>Tous droits réservés</span></p>
+      </div>
+      <div class="credits">
+        Conçu par <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script>
+    const services = {
+      'site-web': {
+        title: 'Création de site web',
+        summary: 'Je conçois et développe des sites web modernes, rapides et responsive, pensés pour mettre en valeur votre activité.',
+        description: 'Chaque projet est pensé pour allier esthétique, performance et simplicité d’utilisation, afin de créer une expérience digitale fluide et professionnelle.',
+        folder: 'developpement-web',
+        images: [
+          '79c62d94154fb332afb84191a996e66f.jpg',
+          'complete-modern-responsive-portfolio-website-in-vue-js-with-tailwind-css.jpg',
+          'grow-your-business-online-with-our-trusted-web-development-company-in-nagpur_-beautiful-design-meets-functionality_.jpg'
+        ],
+        features: [
+          'Design responsive et moderne',
+          'Pages optimisées pour le SEO',
+          'Intégration de formulaires et CMS',
+          'Maintenance et mise à jour'
+        ],
+        conclusion: 'Ce service vous permet d’avoir une présence en ligne crédible, attractive et prête à convertir vos visiteurs en clients.',
+        duration: '2 à 6 semaines',
+        responsible: 'BEBIYI Israel',
+        contact: '+229 0146747478',
+        related: [
+          { title: 'Administration système', href: 'service-details.html?service=administration-systeme', icon: 'bi bi-server', description: 'Maintenance et supervision des infrastructures techniques.' },
+          { title: 'Réseau et sécurité', href: 'service-details.html?service=reseau-securite', icon: 'bi bi-shield-lock', description: 'Protection des données et sécurisation des réseaux.' },
+          { title: 'Graphique design', href: 'service-details.html?service=graphique-design', icon: 'bi bi-palette', description: 'Création d’éléments visuels cohérents et impactants.' }
+        ]
+      },
+      'administration-systeme': {
+        title: 'Administration système',
+        summary: 'J’assure la gestion, la maintenance et l’optimisation de vos systèmes informatiques pour garantir leur stabilité.',
+        description: 'Ce service comprend la supervision des serveurs, la configuration des environnements et la mise en place d’actions préventives pour limiter les interruptions et améliorer la continuité de service.',
+        folder: 'administrateur-systeme',
+        images: [
+          'ChatGPT Image 9 juil. 2026, 11_33_00.png',
+          'ChatGPT Image 9 juil. 2026, 11_35_38.png',
+          'unified-security-dashboard-for-total-control.jpg'
+        ],
+        features: [
+          'Installation et maintenance de serveurs',
+          'Gestion des systèmes d’exploitation',
+          'Sauvegardes et restauration',
+          'Monitoring et optimisation'
+        ],
+        conclusion: 'Un environnement technique fiable permet de sécuriser vos opérations et d’éviter les pertes de temps.',
+        duration: '1 à 4 semaines par mission',
+        responsible: 'BEBIYI Israel',
+        contact: '+229 0146747478',
+        related: [
+          { title: 'Création de site web', href: 'service-details.html?service=site-web', icon: 'bi bi-globe2', description: 'Sites web performants, modernes et adaptés à votre activité.' },
+          { title: 'Réseau et sécurité', href: 'service-details.html?service=reseau-securite', icon: 'bi bi-shield-lock', description: 'Protection des infrastructures et sécurisation des accès.' },
+          { title: 'Graphique design', href: 'service-details.html?service=graphique-design', icon: 'bi bi-palette', description: 'Supports visuels cohérents pour votre marque.' }
+        ]
+      },
+      'reseau-securite': {
+        title: 'Réseau et sécurité',
+        summary: 'Je mets en place des infrastructures réseau robustes et des mesures de sécurité adaptées à vos besoins.',
+        description: 'L’objectif est de protéger vos données, sécuriser vos accès et garantir une circulation fiable des informations au sein de votre organisation.',
+        folder: 'reseau-et-securite',
+        images: [
+          '90-des-entreprises-s-estiment-vulnerables-sur-la-securite-de-leurs-objets-connectes.jpg',
+          'cybersecurity-solutions-cybersecurity-specialist-cybersecurity-consulting-services_.jpg',
+          'alerte-securite.jpg'
+        ],
+        features: [
+          'Configuration de réseau',
+          'Sécurisation des accès',
+          'Protection contre les intrusions',
+          'Politique de sécurité et audit'
+        ],
+        conclusion: 'Une bonne sécurité réseau réduit les risques, renforce la confiance et protège votre activité.',
+        duration: '2 à 5 semaines',
+        responsible: 'BEBIYI Israel',
+        contact: '+229 0146747478',
+        related: [
+          { title: 'Administration système', href: 'service-details.html?service=administration-systeme', icon: 'bi bi-server', description: 'Maintenance des environnements techniques et serveurs.' },
+          { title: 'Création de site web', href: 'service-details.html?service=site-web', icon: 'bi bi-globe2', description: 'Sites performants avec une base technique solide.' },
+          { title: 'Graphique design', href: 'service-details.html?service=graphique-design', icon: 'bi bi-palette', description: 'Visuels professionnels pour renforcer votre image.' }
+        ]
+      },
+      'graphique-design': {
+        title: 'Graphique design',
+        summary: 'Je crée des visuels cohérents, modernes et impactants pour renforcer l’image de votre marque.',
+        description: 'Chaque design est pensé pour raconter votre histoire, transmettre votre message et améliorer votre identité visuelle sur tous vos supports.',
+        folder: 'graphique-design',
+        images: [
+          'b8aa632a781c8f49ef854e99bc08d66a.jpg',
+          'chatgpt-image-9-juil.-2026-09_17_50.png',
+          'professional-graphic-designer.jpg'
+        ],
+        features: [
+          'Logo et charte graphique',
+          'Supports de communication',
+          'Direction artistique',
+          'Visuels pour le web et les réseaux'
+        ],
+        conclusion: 'Un bon graphisme donne de la cohérence à votre image et renforce la mémorisation de votre marque.',
+        duration: '1 à 3 semaines',
+        responsible: 'BEBIYI Israel',
+        contact: '+229 0146747478',
+        related: [
+          { title: 'Création de site web', href: 'service-details.html?service=site-web', icon: 'bi bi-globe2', description: 'Design web associé à une expérience utilisateur soignée.' },
+          { title: 'Administration système', href: 'service-details.html?service=administration-systeme', icon: 'bi bi-server', description: 'Infrastructure technique stable pour vos projets.' },
+          { title: 'Réseau et sécurité', href: 'service-details.html?service=reseau-securite', icon: 'bi bi-shield-lock', description: 'Protection et organisation de vos environnements numériques.' }
+        ]
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const serviceKey = params.get('service');
+    const service = services[serviceKey] || services['site-web'];
+
+    document.title = `${service.title} - SnapFolio`;
+    document.querySelector('.page-title h1').textContent = service.title;
+    document.querySelector('.page-title .breadcrumbs .current').textContent = service.title;
+
+    document.getElementById('service-title').textContent = service.title;
+    document.getElementById('service-summary').textContent = service.summary;
+    document.getElementById('service-description').textContent = service.description;
+    document.getElementById('service-conclusion').textContent = service.conclusion;
+    document.getElementById('service-duration').textContent = service.duration;
+    document.getElementById('service-responsible').textContent = service.responsible;
+    document.getElementById('service-contact').textContent = service.contact;
+
+    const featuresContainer = document.getElementById('service-features');
+    featuresContainer.innerHTML = service.features.map((feature, index) => `
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="${100 + index * 100}">
+        <div class="feature-box d-flex align-items-center">
+          <i class="bi bi-check"></i>
+          <h4>${feature}</h4>
+        </div>
+      </div>
+    `).join('');
+
+    const relatedList = document.getElementById('related-services-list');
+    relatedList.innerHTML = service.related.map((item) => `
+      <div class="service-item">
+        <i class="${item.icon}"></i>
+        <h5><a href="${item.href}">${item.title}</a></h5>
+        <p>${item.description}</p>
+      </div>
+    `).join('');
+
+    const sliderEl = document.querySelector('.service-details-slider');
+    const slidesContainer = sliderEl.querySelector('.swiper-wrapper');
+    const images = service.images || [];
+    const folderName = service.folder || 'developpement-web';
+    slidesContainer.innerHTML = images.map((fileName, index) => `
+      <div class="swiper-slide">
+        <img src="assets/img/services/${folderName}/${encodeURIComponent(fileName)}" alt="${service.title} image ${index + 1}" class="img-fluid" loading="lazy">
+      </div>
+    `).join('');
+
+    // On initialise Swiper manuellement, maintenant que les vraies images sont dans le DOM.
+    // (C'était la cause du bug : le slider avait la classe "init-swiper" et main.js
+    // l'initialisait donc automatiquement pendant qu'il était encore vide, avant l'ajout
+    // des images ci-dessus. Swiper calculait alors les positions/tailles des cadres sur
+    // un slider à 0 slide, puis les vraies images arrivaient sans jamais être repositionnées
+    // correctement — d'où les images mal casées dans leur cadre.)
+    const swiperConfig = JSON.parse(sliderEl.querySelector('.swiper-config').textContent.trim());
+    new Swiper(sliderEl, swiperConfig);
+  </script>
+
+</body>
+
+</html>
